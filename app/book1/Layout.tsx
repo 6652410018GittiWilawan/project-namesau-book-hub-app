@@ -1,0 +1,14 @@
+export default function Layout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <div>
+        <h1 className="text -2xl text-center text-red-600">
+            FACULTY
+        </h1>
+        {children}
+    </div>
+  )
+}
